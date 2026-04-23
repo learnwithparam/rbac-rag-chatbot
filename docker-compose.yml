@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: rbac-rag-chatbot
+    ports:
+      - "7860:7860"
+    volumes:
+      - .:/app
+      - /app/.venv
+      - ./data:/app/data
+      - ./chroma_db:/app/chroma_db
+    env_file:
+      - .env
+    restart: unless-stopped

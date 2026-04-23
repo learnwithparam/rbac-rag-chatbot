@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment
+.env
+.venv/
+.uv/
+env/
+venv/
+ENV/
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data (role-scoped docs + auth + vector DB are user-generated and never checked in)
+data/
+chroma_db/
+*.db
+
+# Gradio
+.gradio/
+
+# Temp
+*.tmp
+.cache/
+
+# Build
+node_modules/
+.next/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
